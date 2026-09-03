@@ -6,6 +6,7 @@ import "../textarea.css";
 export default function Contact() {
   const [sendMessage, { popUpMessage, popUp, setMessage, message }] =
     useFetch();
+
   return (
     <>
       <section>

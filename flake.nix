@@ -1,35 +1,31 @@
 {
-  description = "A very basic flake";
-
+  description = "Flake for my website";
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
 
-    fp.url = "github:hercules-ci/flake-parts";
+    flake-utils.url = "github:numtide/flake-utils";
   };
 
-  outputs = inputs @ {fp, ...}:
-    fp.lib.mkFlake {inherit inputs;} {
-      systems = [
-        "x86_64-linux"
-        "aarch64-linux"
-        "aarch64-darwin"
-        "x86_64-darwin"
-      ];
-
-      perSystem = {pkgs, ...}: {
-        formatter.default = pkgs.alejandra;
+  outputs = {
+    self,
+    nixpkgs,
+    flake-utils,
+    ...
+  }:
+    flake-utils.lib.eachDefaultSystem (
+      system: let
+        pkgs = nixpkgs.legacyPackages.${system};
+      in {
+        formatter = pkgs.alejandra;
 
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
             nodejs
-            pnpm
-            alejandra
+            typescript
           ];
-
-          shellHook = ''
-            echo "Welcome to your flake-parts devshell!"
-          '';
         };
-      };
-    };
+
+        packages.default = import ./default.nix {inherit pkgs;};
+      }
+    );
 }
