@@ -58,7 +58,7 @@ export default function Info() {
         <ul>
           <li>
             <a
-              href="https://github.com/akumarujon/xifetch"
+              href="https://github.com/aelloc/xifetch"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -68,7 +68,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/ObHavo"
+              href="https://github.com/aelloc/ObHavo"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -78,7 +78,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/botland"
+              href="https://github.com/aelloc/botland"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -88,7 +88,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/runner"
+              href="https://github.com/aelloc/runner"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -98,7 +98,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/kawaragi.ts"
+              href="https://github.com/aelloc/kawaragi.ts"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -109,7 +109,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/kawaragi"
+              href="https://github.com/aelloc/kawaragi"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -119,7 +119,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/commits"
+              href="https://github.com/aelloc/commits"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -129,7 +129,7 @@ export default function Info() {
           </li>
           <li>
             <a
-              href="https://github.com/akumarujon/xodus"
+              href="https://github.com/aelloc/xodus"
               target="_blank"
               rel="noopener noreferrer"
             >

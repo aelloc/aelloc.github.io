@@ -1,6 +1,6 @@
 # Website
 
-Source code of [akumarujon.uz](https://akumarujon.uz).
+Source code of [aelloc.uz](https://aelloc.uz).
 
 ## Table of Contents
 
@@ -29,7 +29,7 @@ This website does what every other website does.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/akumarujon/website.git
+   git clone https://github.com/aelloc/website.git
    ```
 2. Navigate into the project directory:
    ```bash
